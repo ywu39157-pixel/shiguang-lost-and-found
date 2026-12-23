@@ -1,0 +1,9 @@
+{
+  "name": "submit-claim",
+  "version": "1.0.0",
+  "description": "提交线索并抢占认领：先条件原子更新状态(未命中返回409)，再写线索，写失败自动回滚状态",
+  "main": "index.js",
+  "dependencies": {
+    "shiguang-auth": "file:../common/shiguang-auth"
+  }
+}

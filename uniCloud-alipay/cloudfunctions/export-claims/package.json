@@ -1,0 +1,9 @@
+{
+  "name": "export-claims",
+  "version": "1.0.0",
+  "description": "导出某条信息的线索清单为CSV并上传云存储，仅发布者本人可操作(非本人403)，返回fileID",
+  "main": "index.js",
+  "dependencies": {
+    "shiguang-auth": "file:../common/shiguang-auth"
+  }
+}

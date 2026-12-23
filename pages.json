@@ -1,0 +1,102 @@
+{
+  "easycom": {
+    "autoscan": true,
+    "custom": {
+      "^uni-(.*)": "@dcloudio/uni-ui/lib/uni-$1/uni-$1.vue",
+      "^sg-(.*)": "@/components/sg-$1/sg-$1.vue"
+    }
+  },
+  "pages": [
+    {
+      "path": "pages/index/index",
+      "style": {
+        "navigationBarTitleText": "拾光 · 校园失物招领",
+        "enablePullDownRefresh": true,
+        "backgroundColor": "#F7F8FA"
+      }
+    },
+    {
+      "path": "pages/list/list",
+      "style": {
+        "navigationBarTitleText": "检索失物",
+        "enablePullDownRefresh": true,
+        "onReachBottomDistance": 80,
+        "backgroundColor": "#F7F8FA"
+      }
+    },
+    {
+      "path": "pages/detail/detail",
+      "style": {
+        "navigationBarTitleText": "物品详情",
+        "backgroundColor": "#F7F8FA"
+      }
+    },
+    {
+      "path": "pages/publish/publish",
+      "style": {
+        "navigationBarTitleText": "发布信息",
+        "backgroundColor": "#F7F8FA"
+      }
+    },
+    {
+      "path": "pages/mine-publish/mine-publish",
+      "style": {
+        "navigationBarTitleText": "我的发布",
+        "enablePullDownRefresh": true,
+        "backgroundColor": "#F7F8FA"
+      }
+    },
+    {
+      "path": "pages/favorite/favorite",
+      "style": {
+        "navigationBarTitleText": "我的收藏",
+        "backgroundColor": "#F7F8FA"
+      }
+    },
+    {
+      "path": "pages/mine/mine",
+      "style": {
+        "navigationBarTitleText": "我的",
+        "backgroundColor": "#F7F8FA"
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "拾光",
+    "navigationBarBackgroundColor": "#FFFFFF",
+    "backgroundColor": "#F7F8FA"
+  },
+  "tabBar": {
+    "color": "#9CA3AF",
+    "selectedColor": "#F59E0B",
+    "backgroundColor": "#FFFFFF",
+    "borderStyle": "black",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "iconPath": "static/tabbar/tab_home_01.png",
+        "selectedIconPath": "static/tabbar/tab_home_01_active.png",
+        "text": "主页"
+      },
+      {
+        "pagePath": "pages/list/list",
+        "iconPath": "static/tabbar/tab_list_02.png",
+        "selectedIconPath": "static/tabbar/tab_list_02_active.png",
+        "text": "搜索"
+      },
+      {
+        "pagePath": "pages/mine-publish/mine-publish",
+        "iconPath": "static/tabbar/tab_publish_03.png",
+        "selectedIconPath": "static/tabbar/tab_publish_03_active.png",
+        "text": "我的发布"
+      },
+      {
+        "pagePath": "pages/mine/mine",
+        "iconPath": "static/tabbar/tab_mine_04.png",
+        "selectedIconPath": "static/tabbar/tab_mine_04_active.png",
+        "text": "我的"
+      }
+    ]
+  }
+}

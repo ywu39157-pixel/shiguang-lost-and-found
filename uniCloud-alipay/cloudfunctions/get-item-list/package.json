@@ -1,0 +1,9 @@
+{
+  "name": "get-item-list",
+  "version": "1.0.0",
+  "description": "分页检索物品列表：固定每页8条，支持类型/分类/状态/关键字组合过滤与排序，自动隐藏关闭满7天的记录",
+  "main": "index.js",
+  "dependencies": {
+    "shiguang-auth": "file:../common/shiguang-auth"
+  }
+}

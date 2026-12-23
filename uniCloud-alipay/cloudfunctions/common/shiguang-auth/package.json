@@ -1,0 +1,6 @@
+{
+  "name": "shiguang-auth",
+  "version": "1.0.0",
+  "description": "拾光校园失物招领云端公共模块：HS256 JWT 签发验签、密码加盐哈希、手机号脱敏、统一响应与临时图片链接转换",
+  "main": "index.js"
+}

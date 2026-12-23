@@ -1,0 +1,40 @@
+/* ==========================================================================
+ * 拾光（Shíguāng）全局视觉设计变量（与任务一视觉规范 100% 对齐）
+ * 换算基准：750rpx = 375px（即设计稿 1px = 2rpx）
+ * ========================================================================== */
+
+/* 品牌主色与暖光色 */
+$sg-primary: #F59E0B;
+$sg-primary-dark: #D97706;
+$sg-primary-light: #FEF3C7;
+
+/* 类型色：寻物（红） / 招领（绿） */
+$sg-lost-color: #DC2626;
+$sg-lost-bg: #FEE2E2;
+$sg-found-color: #059669;
+$sg-found-bg: #D1FAE5;
+
+/* 物品状态色：寻找中（橙） / 已认领（蓝） / 已关闭（灰） */
+$sg-open-color: #D97706;
+$sg-open-bg: #FEF3C7;
+$sg-claimed-color: #2563EB;
+$sg-claimed-bg: #DBEAFE;
+$sg-closed-color: #6B7280;
+$sg-closed-bg: #F3F4F6;
+
+/* 中性背景、边框与文字层级 */
+$sg-bg: #F7F8FA;
+$sg-card-bg: #FFFFFF;
+$sg-border: #E5E7EB;
+$sg-divider: #F3F4F6;
+$sg-text-main: #1F2937;
+$sg-text-sub: #6B7280;
+$sg-text-muted: #9CA3AF;
+
+/* 间距与圆角 */
+$sg-page-px: 24rpx;
+$sg-card-p: 24rpx;
+$sg-gap: 20rpx;
+$sg-radius-card: 24rpx;
+$sg-radius-sm: 16rpx;
+$sg-radius-pill: 999rpx;

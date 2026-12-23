@@ -1,0 +1,18 @@
+{
+  "bsonType": "object",
+  "required": ["studentNo", "nickname", "passwordSalt", "passwordHash"],
+  "permission": {
+    "read": false,
+    "create": false,
+    "update": false,
+    "delete": false
+  },
+  "properties": {
+    "_id": { "description": "用户唯一ID（JWT中的uid）" },
+    "studentNo": { "bsonType": "string", "title": "学号（唯一登录账号）" },
+    "nickname": { "bsonType": "string", "title": "用户昵称" },
+    "passwordSalt": { "bsonType": "string", "title": "随机密码盐" },
+    "passwordHash": { "bsonType": "string", "title": "PBKDF2-SHA256密码哈希" },
+    "createdAt": { "bsonType": "timestamp", "title": "注册时间戳" }
+  }
+}

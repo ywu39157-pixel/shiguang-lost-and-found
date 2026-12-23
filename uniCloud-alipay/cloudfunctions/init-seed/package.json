@@ -1,0 +1,9 @@
+{
+  "name": "init-seed",
+  "version": "1.0.0",
+  "description": "初始化拾光基础数据：上传6张示例图至云存储获取真实fileID，并写入8个分类、2个测试账号、16条校园失物招领及示例线索（幂等）",
+  "main": "index.js",
+  "dependencies": {
+    "shiguang-auth": "file:../common/shiguang-auth"
+  }
+}

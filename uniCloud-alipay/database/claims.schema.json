@@ -1,0 +1,22 @@
+{
+  "bsonType": "object",
+  "required": ["itemId", "userId", "name", "phone", "clue", "result"],
+  "permission": {
+    "read": false,
+    "create": false,
+    "update": false,
+    "delete": false
+  },
+  "properties": {
+    "_id": { "description": "线索记录ID" },
+    "itemId": { "bsonType": "string", "title": "关联物品ID" },
+    "userId": { "bsonType": "string", "title": "提交者uid" },
+    "name": { "bsonType": "string", "title": "联系人称呼" },
+    "phone": { "bsonType": "string", "title": "手机号（公开查询时云端脱敏）" },
+    "clue": { "bsonType": "string", "title": "线索说明与核验特征" },
+    "evidence": { "bsonType": "array", "title": "证据图片fileID列表" },
+    "claimType": { "bsonType": "string", "enum": ["claim", "clue"], "title": "抢占认领或补充线索" },
+    "result": { "bsonType": "string", "enum": ["pending", "accepted", "rejected"], "title": "线索处理结果" },
+    "createdAt": { "bsonType": "timestamp", "title": "提交时间戳" }
+  }
+}

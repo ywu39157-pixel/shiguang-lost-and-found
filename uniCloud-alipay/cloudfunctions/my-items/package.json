@@ -1,0 +1,9 @@
+{
+  "name": "my-items",
+  "version": "1.0.0",
+  "description": "查询当前登录用户本人发布的信息，支持按状态过滤与8条分页，附带线索数",
+  "main": "index.js",
+  "dependencies": {
+    "shiguang-auth": "file:../common/shiguang-auth"
+  }
+}

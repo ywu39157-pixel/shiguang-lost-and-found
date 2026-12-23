@@ -1,0 +1,15 @@
+{
+  "name": "cleanup-closed-items",
+  "version": "1.0.0",
+  "description": "定时清理关闭满30天的物品、关联线索及云存储图片（无管理员自治生命周期）",
+  "main": "index.js",
+  "cloudfunction-config": {
+    "triggers": [
+      {
+        "name": "dailyCleanup",
+        "type": "timer",
+        "config": "0 0 3 * * * *"
+      }
+    ]
+  }
+}

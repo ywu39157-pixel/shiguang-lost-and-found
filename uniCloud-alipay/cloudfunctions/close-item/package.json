@@ -1,0 +1,9 @@
+{
+  "name": "close-item",
+  "version": "1.0.0",
+  "description": "标记已找回(关闭)或重新开启：条件更新状态，非本人返回403",
+  "main": "index.js",
+  "dependencies": {
+    "shiguang-auth": "file:../common/shiguang-auth"
+  }
+}

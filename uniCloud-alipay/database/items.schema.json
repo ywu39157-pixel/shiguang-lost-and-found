@@ -1,0 +1,34 @@
+{
+  "bsonType": "object",
+  "required": ["title", "type", "categoryId", "happenTime", "place", "desc", "contact", "contactPublic", "status", "ownerId"],
+  "permission": {
+    "read": false,
+    "create": false,
+    "update": false,
+    "delete": false
+  },
+  "properties": {
+    "_id": { "description": "物品唯一ID" },
+    "title": { "bsonType": "string", "title": "物品标题" },
+    "type": { "bsonType": "string", "enum": ["lost", "found"], "title": "类型：寻物/招领" },
+    "categoryId": { "bsonType": "string", "title": "分类ID" },
+    "happenTime": { "bsonType": "timestamp", "title": "丢失或拾获时间戳(ms)" },
+    "place": { "bsonType": "string", "title": "丢失或拾获地点" },
+    "desc": { "bsonType": "string", "title": "详细描述" },
+    "images": { "bsonType": "array", "title": "云存储fileID列表（禁止存本地路径与base64）" },
+    "contact": { "bsonType": "string", "title": "联系方式" },
+    "contactPublic": { "bsonType": "bool", "title": "是否公开联系方式" },
+    "reward": { "bsonType": "string", "title": "寻物专属：酬谢说明" },
+    "storagePlace": { "bsonType": "string", "title": "招领专属：当前存放位置" },
+    "verifyTip": { "bsonType": "string", "title": "招领专属：认领核验问题" },
+    "status": { "bsonType": "string", "enum": ["open", "claimed", "closed"], "title": "状态（仅云端修改）" },
+    "ownerId": { "bsonType": "string", "title": "发布者uid" },
+    "ownerName": { "bsonType": "string", "title": "发布者昵称" },
+    "claimedBy": { "bsonType": "string", "title": "抢占认领者uid" },
+    "views": { "bsonType": "int", "title": "浏览量（原子自增）" },
+    "claimCount": { "bsonType": "int", "title": "线索数量" },
+    "closedAt": { "bsonType": "timestamp", "title": "关闭时间戳（用于7天隐藏与30天清理）" },
+    "createdAt": { "bsonType": "timestamp", "title": "创建时间戳" },
+    "updatedAt": { "bsonType": "timestamp", "title": "更新时间戳" }
+  }
+}

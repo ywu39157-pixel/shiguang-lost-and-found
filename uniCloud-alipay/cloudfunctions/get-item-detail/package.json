@@ -1,0 +1,9 @@
+{
+  "name": "get-item-detail",
+  "version": "1.0.0",
+  "description": "查询物品详情并原子自增浏览量，返回云端脱敏后的线索列表；记录不存在返回404",
+  "main": "index.js",
+  "dependencies": {
+    "shiguang-auth": "file:../common/shiguang-auth"
+  }
+}

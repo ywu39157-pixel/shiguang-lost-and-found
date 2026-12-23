@@ -1,0 +1,16 @@
+{
+  "bsonType": "object",
+  "required": ["name", "icon", "order"],
+  "permission": {
+    "read": false,
+    "create": false,
+    "update": false,
+    "delete": false
+  },
+  "properties": {
+    "_id": { "description": "分类唯一标识" },
+    "name": { "bsonType": "string", "title": "分类名称" },
+    "icon": { "bsonType": "string", "title": "分类图标路径" },
+    "order": { "bsonType": "int", "title": "排序权重（升序）" }
+  }
+}

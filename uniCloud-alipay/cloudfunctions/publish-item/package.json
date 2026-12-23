@@ -1,0 +1,9 @@
+{
+  "name": "publish-item",
+  "version": "1.0.0",
+  "description": "新增或编辑物品信息：JWT鉴权、二次校验、仅允许云存储fileID，编辑校验归属非本人返回403",
+  "main": "index.js",
+  "dependencies": {
+    "shiguang-auth": "file:../common/shiguang-auth"
+  }
+}
